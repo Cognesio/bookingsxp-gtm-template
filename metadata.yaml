@@ -1,0 +1,5 @@
+homepage: "https://bookingsxp.com/docs/gtm-ga4"
+documentation: "https://bookingsxp.com/docs/gtm-ga4"
+versions:
+  - sha: c23de62542e095eb194882d9ed93cb0daf65c515
+    changeNotes: First release.
